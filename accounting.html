@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>نظام المحاسبة والحسابات | السهم سوفت</title>
+  <meta name="description" content="دليل حسابات وقيود يومية وميزان مراجعة وقوائم مالية، مع ربط المخزون والمبيعات في نظام واحد.">
+  <meta name="theme-color" content="#12061F">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="السهم سوفت">
+  <meta property="og:title" content="نظام المحاسبة والحسابات | السهم سوفت">
+  <meta property="og:description" content="دليل حسابات وقيود يومية وميزان مراجعة وقوائم مالية، مع ربط المخزون والمبيعات في نظام واحد.">
+  <meta property="og:image" content="assets/logo.png">
+  <link rel="icon" href="assets/logo.png">
+  <script>try{if(localStorage.getItem("alsahm-lang")==="en"){var _h=document.documentElement;_h.setAttribute("lang","en");_h.setAttribute("dir","ltr");_h.classList.add("lang-en")}}catch(e){}</script>
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/output.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/chat.js" defer></script>
+  <script src="js/i18n.js" defer></script>
+</head>
+<body class="bg-white text-body">
+  <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:start-3 focus:z-[100] focus:rounded-lg focus:bg-brand focus:px-4 focus:py-2 focus:text-white">تخطَّ إلى المحتوى</a>
+  <header id="siteHeader" class="sticky top-0 z-50">
+  <!-- الشريط العلوي -->
+  <div class="hidden border-b border-line bg-[#FAF6FF] text-body md:block">
+    <div class="wrap flex h-9 items-center justify-between text-[12.5px]">
+      <div class="flex items-center gap-4">
+        <a href="tel:+966554635042" class="flex items-center gap-1.5 transition hover:text-brand" dir="ltr">
+          <span class="text-muted">المبيعات:</span> <span class="font-bold tracking-wide">+966 55 463 5042</span>
+        </a>
+        <span class="h-3 w-px bg-line"></span>
+        <a href="https://wa.me/966554635042" target="_blank" rel="noopener" class="flex items-center gap-1.5 transition hover:text-brand">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.2 1.2-1.7 1.2-.4 0-1 .1-3.2-.9s-3.5-3.4-3.6-3.6c-.1-.2-.9-1.3-.9-2.4s.6-1.7.8-1.9c.2-.2.4-.3.6-.3h.5c.2 0 .4 0 .6.4l.8 1.9c.1.2 0 .4-.1.6l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.2 1.6 1.9 1.1.9 1.4.9 1.6 1 .2.1.4.1.6-.1l.8-.9c.2-.2.4-.2.6-.1l1.8.9c.2.1.4.2.4.3.1.1.1.6-.1 1.2Z"/></svg>
+          دعم فني على واتساب
+        </a>
+      </div>
+      <div class="flex items-center gap-4">
+        <span class="flex items-center gap-1.5 text-muted">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          الطائف · السعودية
+        </span>
+        <span class="h-3 w-px bg-line"></span>
+        <a href="e-invoicing.html" class="transition hover:text-brand">دليل الفاتورة الإلكترونية</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- الشريط الرئيسي -->
+  <div class="relative border-b border-line bg-white/90 backdrop-blur-md" id="navBar">
+    <div class="wrap flex h-[68px] items-center justify-between gap-3">
+      <a href="index.html" class="flex shrink-0 items-center" aria-label="السهم سوفت — الرئيسية">
+        <img src="assets/logo.png" alt="السهم سوفت" class="h-9 w-auto md:h-11">
+      </a>
+
+      <nav class="hidden items-center gap-1 lg:flex" aria-label="التنقل الرئيسي">
+        <button type="button" class="nav-item" aria-haspopup="true" data-menu-trigger="products" aria-expanded="false" aria-controls="menu-products">
+          المنتجات
+          <svg class="caret h-3.5 w-3.5 transition-transform" viewBox="0 0 15 15" fill="currentColor" aria-hidden="true"><path d="M4.2 6.2a.6.6 0 0 1 .8 0L7.5 8.7l2.5-2.5a.6.6 0 1 1 .8.8l-2.9 2.9a.6.6 0 0 1-.8 0L4.2 7a.6.6 0 0 1 0-.8Z"/></svg>
+        </button>
+        <button type="button" class="nav-item" aria-haspopup="true" data-menu-trigger="sectors" aria-expanded="false" aria-controls="menu-sectors">
+          القطاعات
+          <svg class="caret h-3.5 w-3.5 transition-transform" viewBox="0 0 15 15" fill="currentColor" aria-hidden="true"><path d="M4.2 6.2a.6.6 0 0 1 .8 0L7.5 8.7l2.5-2.5a.6.6 0 1 1 .8.8l-2.9 2.9a.6.6 0 0 1-.8 0L4.2 7a.6.6 0 0 1 0-.8Z"/></svg>
+        </button>
+        <a href="pricing.html" class="nav-item" data-nav="pricing" aria-current="false">الأسعار</a>
+        <button type="button" class="nav-item" aria-haspopup="true" data-menu-trigger="accountants" aria-expanded="false" aria-controls="menu-accountants">
+          مزايا للمحاسبين
+          <svg class="caret h-3.5 w-3.5 transition-transform" viewBox="0 0 15 15" fill="currentColor" aria-hidden="true"><path d="M4.2 6.2a.6.6 0 0 1 .8 0L7.5 8.7l2.5-2.5a.6.6 0 1 1 .8.8l-2.9 2.9a.6.6 0 0 1-.8 0L4.2 7a.6.6 0 0 1 0-.8Z"/></svg>
+        </button>
+        <button type="button" class="nav-item" aria-haspopup="true" data-menu-trigger="learn" aria-expanded="false" aria-controls="menu-learn">
+          الموارد
+          <svg class="caret h-3.5 w-3.5 transition-transform" viewBox="0 0 15 15" fill="currentColor" aria-hidden="true"><path d="M4.2 6.2a.6.6 0 0 1 .8 0L7.5 8.7l2.5-2.5a.6.6 0 1 1 .8.8l-2.9 2.9a.6.6 0 0 1-.8 0L4.2 7a.6.6 0 0 1 0-.8Z"/></svg>
+        </button>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <button id="langToggle" type="button" class="lang-toggle" lang="en" aria-label="Switch to English" title="Switch to English"><span class="lang-toggle__label">EN</span></button>
+        <a href="tel:+966554635042" class="btn btn-outline btn-sm nav-cta hidden xl:inline-flex">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
+          اتصل بنا
+        </a>
+        <a href="contact.html" class="btn btn-primary btn-sm nav-cta hidden sm:inline-flex">اطلب نسخة تجريبية</a>
+        <button id="menuOpen" type="button" class="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-line text-heading lg:hidden" aria-expanded="false" aria-controls="mobileNav" aria-label="فتح القائمة">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+      <!-- ميجا منيو: المنتجات -->
+  <div id="menu-products" class="mega" data-menu-panel="products" data-open="false" aria-hidden="true">
+    <div class="mega-panel">
+      <div class="mega-group">
+        <p class="mega-group-label">المنتجات</p>
+        <a href="pos.html" class="mega-row"><span class="mega-row-title">نقاط البيع (POS)</span><span class="mega-row-desc">كاشير سريع، فاتورة إلكترونية، وربط مدى</span></a>
+        <a href="inventory.html" class="mega-row"><span class="mega-row-title">المخزون والمستودعات</span><span class="mega-row-desc">أصناف، صلاحيات، جرد، وتنبيهات نقص</span></a>
+        <a href="accounting.html" class="mega-row"><span class="mega-row-title">المحاسبة والحسابات</span><span class="mega-row-desc">دليل حسابات، قيود، وتقارير مالية</span></a>
+        <a href="erp.html" class="mega-row"><span class="mega-row-title">الباقة الشاملة ERP</span><span class="mega-row-desc">كل الأنظمة في نظام واحد للشركات والفروع</span></a>
+        <a href="e-invoicing.html" class="mega-row"><span class="mega-row-title">الفاتورة الإلكترونية</span><span class="mega-row-desc">المرحلتان الأولى والثانية مع زاتكا</span></a>
+      </div>
+      <div class="mega-group">
+        <p class="mega-group-label">المزايا</p>
+        <div class="mega-cols2">
+          <a href="e-invoicing.html" class="mega-row"><span class="mega-row-title">ربط مدى</span><span class="mega-row-desc">الدفع بالشبكة من الكاشير</span></a>
+          <a href="inventory.html" class="mega-row"><span class="mega-row-title">الميزان الإلكتروني</span><span class="mega-row-desc">وزن الصنف على الفاتورة</span></a>
+          <a href="pos.html" class="mega-row"><span class="mega-row-title">طابعات وقارئ باركود</span><span class="mega-row-desc">طابعة حرارية وقارئ جاهزين</span></a>
+          <a href="accounting.html" class="mega-row"><span class="mega-row-title">التقارير والتحليلات</span><span class="mega-row-desc">مبيعات وأرباح ومخزون</span></a>
+          <a href="erp.html" class="mega-row"><span class="mega-row-title">الفروع والصلاحيات</span><span class="mega-row-desc">كل فرع بحسابه وصلاحياته</span></a>
+          <a href="erp.html" class="mega-row"><span class="mega-row-title">النسخ الاحتياطي</span><span class="mega-row-desc">نسخة تلقائية للرجوع لها</span></a>
+          <a href="erp.html" class="mega-row"><span class="mega-row-title">نسخة محلية وسحابية</span><span class="mega-row-desc">على جهازك أو على السحابة</span></a>
+          <a href="erp.html" class="mega-row"><span class="mega-row-title">الربط مع سلة وزد</span><span class="mega-row-desc">طلبات المتجر تدخل المخزون</span></a>
+        </div>
+      </div>
+      <div class="mega-promo">
+        <p class="text-[12.5px] font-extrabold text-heading">الأجهزة والملحقات من عندنا</p>
+        <p class="mt-1 text-[12px] leading-relaxed text-muted">كاشير، طابعة حرارية، ميزان، قارئ باركود، درج نقدي، وورق كاشير.</p>
+        <a href="pricing.html#hardware" class="mt-2 inline-flex items-center gap-1 text-[12.5px] font-bold text-brand hover:underline">شوف الأسعار ←</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ميجا منيو: القطاعات -->
+  <div id="menu-sectors" class="mega" data-menu-panel="sectors" data-open="false" aria-hidden="true">
+    <div class="mega-panel">
+      <div class="mega-group">
+        <p class="mega-group-label">التجارة والتجزئة</p>
+        <a href="sectors.html#grocery" class="mega-row"><span class="mega-row-title">تموينات وبقالات</span><span class="mega-row-desc">أصناف كثيرة وسرعة على الكاشير</span></a>
+        <a href="sectors.html#retail" class="mega-row"><span class="mega-row-title">تجزئة وجملة</span><span class="mega-row-desc">أسعار جملة وفواتير بالكميات</span></a>
+        <a href="sectors.html#produce" class="mega-row"><span class="mega-row-title">خضار وعطارة</span><span class="mega-row-desc">وزن وأسعار متغيرة يومياً</span></a>
+      </div>
+      <div class="mega-group">
+        <p class="mega-group-label">الأغذية والمشروبات</p>
+        <a href="sectors.html#cafe" class="mega-row"><span class="mega-row-title">كافيهات ومطاعم</span><span class="mega-row-desc">إضافات وأحجام وطاولات</span></a>
+        <a href="sectors.html#bakery" class="mega-row"><span class="mega-row-title">مخابز وحلويات</span><span class="mega-row-desc">بيع بالوزن والقطعة</span></a>
+      </div>
+      <div class="mega-group">
+        <p class="mega-group-label">الخدمات</p>
+        <a href="sectors.html#pharmacy" class="mega-row"><span class="mega-row-title">صيدليات</span><span class="mega-row-desc">دفعات وصلاحية وتشغيلة</span></a>
+        <a href="sectors.html#services" class="mega-row"><span class="mega-row-title">صالونات ومغاسل</span><span class="mega-row-desc">خدمات ومواعيد وفواتير</span></a>
+      </div>
+      <div class="mega-group">
+        <p class="mega-group-label">الصناعة والتوزيع</p>
+        <a href="sectors.html#factory" class="mega-row"><span class="mega-row-title">مصانع صغيرة</span><span class="mega-row-desc">مواد خام وتكلفة إنتاج</span></a>
+        <a href="sectors.html#distribution" class="mega-row"><span class="mega-row-title">توزيع ومندوبين</span><span class="mega-row-desc">مندوبين وعملاء وأرصدة</span></a>
+        <a href="sectors.html" class="mega-row"><span class="mega-row-title !text-brand">كل القطاعات ←</span></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ميجا منيو: مزايا للمحاسبين -->
+  <div id="menu-accountants" class="mega" data-menu-panel="accountants" data-open="false" aria-hidden="true">
+    <div class="mega-panel">
+      <div class="mega-group">
+        <p class="mega-group-label">مزايا للمحاسبين</p>
+        <a href="partners.html" class="mega-row"><span class="mega-row-title">للمحاسبين</span><span class="mega-row-desc">دفاتر عميلك وتقاريره في دقيقة</span></a>
+        <a href="accounting.html" class="mega-row"><span class="mega-row-title">دليل الحسابات والقيود</span><span class="mega-row-desc">قيود يومية وقوائم مالية</span></a>
+        <a href="accounting.html#tax" class="mega-row"><span class="mega-row-title">الإقرارات الضريبية</span><span class="mega-row-desc">ضريبة القيمة المضافة جاهزة</span></a>
+        <a href="partners.html" class="mega-row"><span class="mega-row-title">تصدير للمراجعة</span><span class="mega-row-desc">ملفات جاهزة لمراجع الحسابات</span></a>
+      </div>
+      <div class="mega-group">
+        <p class="mega-group-label">الشركاء</p>
+        <a href="partners.html#firms" class="mega-row"><span class="mega-row-title">الشركاء من مكاتب المحاسبة</span><span class="mega-row-desc">عمولة إحالة معلنة وخصم لعملائك</span></a>
+        <a href="partners.html#firms" class="mega-row"><span class="mega-row-title">دعم فني من فريقنا</span><span class="mega-row-desc">إحنا اللي بنتابع عملاءك</span></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ميجا منيو: الموارد -->
+  <div id="menu-learn" class="mega" data-menu-panel="learn" data-open="false" aria-hidden="true">
+    <div class="mega-panel">
+      <div class="mega-group">
+        <p class="mega-group-label">تعلّم</p>
+        <a href="e-invoicing.html" class="mega-row"><span class="mega-row-title">دليل الفاتورة الإلكترونية</span><span class="mega-row-desc">المرحلتان وشروط الهيئة</span></a>
+        <a href="faq.html" class="mega-row"><span class="mega-row-title">الأسئلة الشائعة</span><span class="mega-row-desc">16 سؤال قبل الشراء</span></a>
+        <a href="compare.html" class="mega-row"><span class="mega-row-title">مقارنة الأنظمة</span><span class="mega-row-desc">إيه الفرق بين الباقات</span></a>
+      </div>
+      <div class="mega-group">
+        <p class="mega-group-label">الشركة</p>
+        <a href="about.html" class="mega-row"><span class="mega-row-title">عن السهم سوفت</span><span class="mega-row-desc">شركة من الطائف من 2014</span></a>
+        <a href="sectors.html" class="mega-row"><span class="mega-row-title">القطاعات التي نخدمها</span><span class="mega-row-desc">9 قطاعات في المملكة</span></a>
+        <a href="partners.html" class="mega-row"><span class="mega-row-title">برنامج الشركاء</span><span class="mega-row-desc">للمحاسبين ومكاتب المراجعة</span></a>
+      </div>
+      <div class="mega-group">
+        <p class="mega-group-label">الدعم</p>
+        <a href="contact.html" class="mega-row"><span class="mega-row-title">تواصل معنا</span><span class="mega-row-desc">نموذج طلب نسخة تجريبية</span></a>
+        <a href="https://wa.me/966554635042" target="_blank" rel="noopener" class="mega-row"><span class="mega-row-title">واتساب الدعم الفني</span><span class="mega-row-desc">رد على واتساب في وقت العمل</span></a>
+        <a href="tel:+966554635042" class="mega-row"><span class="mega-row-title">اتصال مباشر</span><span class="mega-row-desc" dir="ltr">+966 55 463 5042</span></a>
+      </div>
+    </div>
+  </div>
+
+  </div>
+</header>
+
+  <!-- قائمة الموبايل -->
+<div id="mobileScrim" class="mnav-scrim" data-open="false"></div>
+<aside id="mobileNav" class="mnav-panel" data-open="false" aria-hidden="true" aria-label="قائمة التنقل">
+  <div class="flex items-center justify-between border-b border-line px-5 py-4">
+    <img src="assets/logo.png" alt="السهم سوفت" class="h-9 w-auto">
+    <button id="menuClose" type="button" class="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-line text-heading" aria-label="إغلاق القائمة">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+  </div>
+  <div class="flex-1 overflow-y-auto px-5 py-3">
+    <button type="button" class="mnav-acc-btn" data-acc aria-expanded="false" aria-controls="m-prod">المنتجات <svg class="acc-caret h-4 w-4" viewBox="0 0 15 15" fill="currentColor"><path d="M4.2 6.2a.6.6 0 0 1 .8 0L7.5 8.7l2.5-2.5a.6.6 0 1 1 .8.8l-2.9 2.9a.6.6 0 0 1-.8 0L4.2 7a.6.6 0 0 1 0-.8Z"/></svg></button>
+    <div id="m-prod" style="display:none" class="pb-3 pt-1">
+      <p class="mnav-group">المنتجات</p>
+      <a href="pos.html" class="mnav-link"><span class="mnav-link-title">نقاط البيع (POS)</span><span class="mnav-link-desc">كاشير سريع، فاتورة إلكترونية، وربط مدى</span></a>
+      <a href="inventory.html" class="mnav-link"><span class="mnav-link-title">المخزون والمستودعات</span><span class="mnav-link-desc">أصناف، صلاحيات، جرد، وتنبيهات نقص</span></a>
+      <a href="accounting.html" class="mnav-link"><span class="mnav-link-title">المحاسبة والحسابات</span><span class="mnav-link-desc">دليل حسابات، قيود، وتقارير مالية</span></a>
+      <a href="erp.html" class="mnav-link"><span class="mnav-link-title">الباقة الشاملة ERP</span><span class="mnav-link-desc">كل الأنظمة في نظام واحد</span></a>
+      <a href="e-invoicing.html" class="mnav-link"><span class="mnav-link-title">الفاتورة الإلكترونية</span><span class="mnav-link-desc">المرحلتان الأولى والثانية مع زاتكا</span></a>
+      <p class="mnav-group">المزايا</p>
+      <a href="e-invoicing.html" class="mnav-link"><span class="mnav-link-title">ربط مدى</span><span class="mnav-link-desc">الدفع بالشبكة من الكاشير</span></a>
+      <a href="inventory.html" class="mnav-link"><span class="mnav-link-title">الميزان الإلكتروني</span><span class="mnav-link-desc">وزن الصنف على الفاتورة</span></a>
+      <a href="accounting.html" class="mnav-link"><span class="mnav-link-title">التقارير والتحليلات</span><span class="mnav-link-desc">مبيعات وأرباح ومخزون</span></a>
+      <a href="erp.html" class="mnav-link"><span class="mnav-link-title">الفروع والصلاحيات</span><span class="mnav-link-desc">كل فرع بحسابه وصلاحياته</span></a>
+    </div>
+    <button type="button" class="mnav-acc-btn" data-acc aria-expanded="false" aria-controls="m-sec">القطاعات <svg class="acc-caret h-4 w-4" viewBox="0 0 15 15" fill="currentColor"><path d="M4.2 6.2a.6.6 0 0 1 .8 0L7.5 8.7l2.5-2.5a.6.6 0 1 1 .8.8l-2.9 2.9a.6.6 0 0 1-.8 0L4.2 7a.6.6 0 0 1 0-.8Z"/></svg></button>
+    <div id="m-sec" style="display:none" class="pb-3 pt-1">
+      <p class="mnav-group">التجارة والتجزئة</p>
+      <a href="sectors.html#grocery" class="mnav-link"><span class="mnav-link-title">تموينات وبقالات</span><span class="mnav-link-desc">أصناف كثيرة وسرعة على الكاشير</span></a>
+      <a href="sectors.html#retail" class="mnav-link"><span class="mnav-link-title">تجزئة وجملة</span><span class="mnav-link-desc">أسعار جملة وفواتير بالكميات</span></a>
+      <a href="sectors.html#produce" class="mnav-link"><span class="mnav-link-title">خضار وعطارة</span><span class="mnav-link-desc">وزن وأسعار متغيرة يومياً</span></a>
+      <p class="mnav-group">الأغذية والمشروبات</p>
+      <a href="sectors.html#cafe" class="mnav-link"><span class="mnav-link-title">كافيهات ومطاعم</span><span class="mnav-link-desc">إضافات وأحجام وطاولات</span></a>
+      <a href="sectors.html#bakery" class="mnav-link"><span class="mnav-link-title">مخابز وحلويات</span><span class="mnav-link-desc">بيع بالوزن والقطعة</span></a>
+      <p class="mnav-group">الخدمات</p>
+      <a href="sectors.html#pharmacy" class="mnav-link"><span class="mnav-link-title">صيدليات</span><span class="mnav-link-desc">دفعات وصلاحية وتشغيلة</span></a>
+      <a href="sectors.html#services" class="mnav-link"><span class="mnav-link-title">صالونات ومغاسل</span><span class="mnav-link-desc">خدمات ومواعيد وفواتير</span></a>
+      <p class="mnav-group">الصناعة والتوزيع</p>
+      <a href="sectors.html#factory" class="mnav-link"><span class="mnav-link-title">مصانع صغيرة</span><span class="mnav-link-desc">مواد خام وتكلفة إنتاج</span></a>
+      <a href="sectors.html#distribution" class="mnav-link"><span class="mnav-link-title">توزيع ومندوبين</span><span class="mnav-link-desc">مندوبين وعملاء وأرصدة</span></a>
+      <a href="sectors.html" class="mnav-link"><span class="mnav-link-title text-brand">كل القطاعات</span></a>
+    </div>
+    <a href="pricing.html" class="mnav-acc-btn">الأسعار</a>
+    <button type="button" class="mnav-acc-btn" data-acc aria-expanded="false" aria-controls="m-acc">مزايا للمحاسبين <svg class="acc-caret h-4 w-4" viewBox="0 0 15 15" fill="currentColor"><path d="M4.2 6.2a.6.6 0 0 1 .8 0L7.5 8.7l2.5-2.5a.6.6 0 1 1 .8.8l-2.9 2.9a.6.6 0 0 1-.8 0L4.2 7a.6.6 0 0 1 0-.8Z"/></svg></button>
+    <div id="m-acc" style="display:none" class="pb-3 pt-1">
+      <p class="mnav-group">مزايا للمحاسبين</p>
+      <a href="partners.html" class="mnav-link"><span class="mnav-link-title">للمحاسبين</span><span class="mnav-link-desc">دفاتر عميلك وتقاريره في دقيقة</span></a>
+      <a href="accounting.html" class="mnav-link"><span class="mnav-link-title">دليل الحسابات والقيود</span><span class="mnav-link-desc">قيود يومية وقوائم مالية</span></a>
+      <a href="accounting.html#tax" class="mnav-link"><span class="mnav-link-title">الإقرارات الضريبية</span><span class="mnav-link-desc">ضريبة القيمة المضافة جاهزة</span></a>
+      <p class="mnav-group">الشركاء</p>
+      <a href="partners.html#firms" class="mnav-link"><span class="mnav-link-title">الشركاء من مكاتب المحاسبة</span><span class="mnav-link-desc">عمولة إحالة معلنة وخصم لعملائك</span></a>
+    </div>
+    <button type="button" class="mnav-acc-btn" data-acc aria-expanded="false" aria-controls="m-learn">الموارد <svg class="acc-caret h-4 w-4" viewBox="0 0 15 15" fill="currentColor"><path d="M4.2 6.2a.6.6 0 0 1 .8 0L7.5 8.7l2.5-2.5a.6.6 0 1 1 .8.8l-2.9 2.9a.6.6 0 0 1-.8 0L4.2 7a.6.6 0 0 1 0-.8Z"/></svg></button>
+    <div id="m-learn" style="display:none" class="pb-3 pt-1">
+      <p class="mnav-group">تعلّم</p>
+      <a href="e-invoicing.html" class="mnav-link"><span class="mnav-link-title">دليل الفاتورة الإلكترونية</span><span class="mnav-link-desc">المرحلتان وشروط الهيئة</span></a>
+      <a href="faq.html" class="mnav-link"><span class="mnav-link-title">الأسئلة الشائعة</span><span class="mnav-link-desc">16 سؤال قبل الشراء</span></a>
+      <a href="compare.html" class="mnav-link"><span class="mnav-link-title">مقارنة الأنظمة</span><span class="mnav-link-desc">إيه الفرق بين الباقات</span></a>
+      <p class="mnav-group">الشركة</p>
+      <a href="about.html" class="mnav-link"><span class="mnav-link-title">عن السهم سوفت</span><span class="mnav-link-desc">شركة من الطائف من 2014</span></a>
+      <a href="sectors.html" class="mnav-link"><span class="mnav-link-title">القطاعات التي نخدمها</span><span class="mnav-link-desc">9 قطاعات في المملكة</span></a>
+      <a href="partners.html" class="mnav-link"><span class="mnav-link-title">برنامج الشركاء</span><span class="mnav-link-desc">للمحاسبين ومكاتب المراجعة</span></a>
+      <p class="mnav-group">الدعم</p>
+      <a href="contact.html" class="mnav-link"><span class="mnav-link-title">تواصل معنا</span><span class="mnav-link-desc">نموذج طلب نسخة تجريبية</span></a>
+      <a href="https://wa.me/966554635042" target="_blank" rel="noopener" class="mnav-link"><span class="mnav-link-title">واتساب الدعم الفني</span><span class="mnav-link-desc">رد على واتساب في وقت العمل</span></a>
+    </div>
+  </div>
+  <div class="border-t border-line px-5 py-4">
+    <a href="contact.html" class="btn btn-primary w-full">اطلب نسخة تجريبية</a>
+    <a href="https://wa.me/966554635042" target="_blank" rel="noopener" class="btn btn-wa mt-2 w-full">واتساب: <span dir="ltr" class="inline-block"><span dir="ltr" class="inline-block">0554 635 042</span></span></a>
+  </div>
+</aside>
+
+  <main id="main">
+<section class="relative overflow-hidden hero-soft py-10">
+    <div class="pointer-events-none absolute -top-24 start-1/2 h-72 w-72 rounded-full bg-brand/10 blur-[110px]"></div>
+  <div class="wrap relative">
+    <nav class="text-[12.5px] text-muted"><a href="index.html" class="hover:text-brand">الرئيسية</a> <span class="mx-1">/</span> المنتجات <span class="mx-1">/</span> المحاسبة</nav>
+    <h1 class="mt-4 max-w-3xl text-[clamp(1.7rem,1.2rem+1.8vw,2.6rem)] font-black">نظام محاسبي بيقفل الشهر من غير ما تفتح دفتر</h1>
+    <p class="mt-3 max-w-2xl text-[15px] leading-[1.9] text-body">
+      دليل حسابات، قيود يومية، ميزان مراجعة، وقوائم مالية — كلها مربوطة بالمبيعات والمخزون.
+      المحاسب بيفتح النظام ويلاقي القيود جاهزة بدل ما يجمعها من أكتر من ملف.
+    </p>
+    <div class="mt-6 flex flex-wrap gap-3">
+      <a href="contact.html?package=erp" class="btn btn-primary">اطلب نسخة تجريبية</a>
+      <a href="partners.html" class="btn btn-ghost-light">محتاج محاسب؟ برنامج الشركاء</a>
+    </div>
+  </div>
+</section>
+
+<section class="wrap py-11">
+  <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+    <div class="card p-5"><h3 class="text-[15px]">دليل حسابات مرن</h3><p class="mt-1.5 text-[13px] leading-relaxed text-body">شجرة حسابات تكوّنها على طبيعة نشاطك، مع مستويات ومراكز تكلفة.</p></div>
+    <div class="card p-5"><h3 class="text-[15px]">قيود يومية</h3><p class="mt-1.5 text-[13px] leading-relaxed text-body">قيد يدوي أو تلقائي من الفواتير والسندات، مع ربط المستند.</p></div>
+    <div class="card p-5"><h3 class="text-[15px]">سندات قبض وصرف</h3><p class="mt-1.5 text-[13px] leading-relaxed text-body">تحصيل من عميل أو صرف لمورد، وربطها بالبنك أو الصندوق.</p></div>
+    <div class="card p-5"><h3 class="text-[15px]">ميزان مراجعة</h3><p class="mt-1.5 text-[13px] leading-relaxed text-body">أرصدة كل حساب في لحظة، مع مقارنة بالفترة السابقة.</p></div>
+    <div class="card p-5"><h3 class="text-[15px]">قوائم مالية</h3><p class="mt-1.5 text-[13px] leading-relaxed text-body">قائمة الدخل، الأرباح والخسائر، والميزانية العمومية.</p></div>
+    <div class="card p-5"><h3 class="text-[15px]">ضريبة القيمة المضافة</h3><p class="mt-1.5 text-[13px] leading-relaxed text-body">تجميع ضريبة المبيعات والمشتريات لتحضير الإقرار.</p></div>
+  </div>
+</section>
+
+<section class="bg-surface py-10">
+  <div class="wrap grid gap-8 lg:grid-cols-[1.05fr_0.95fr] lg:items-center">
+    <div class="rounded-2xl border border-line bg-white p-6">
+      <div class="flex items-center justify-between border-b border-line pb-3">
+        <p class="text-[13px] font-extrabold text-heading">ميزان المراجعة — ديسمبر</p>
+        <span class="rounded-md bg-cyan-soft px-2 py-0.5 text-[10.5px] font-extrabold text-cyan-dark">محدَّث</span>
+      </div>
+      <div class="mt-3 space-y-2 text-[12.5px]">
+        <div class="flex justify-between border-b border-line/70 pb-2"><span class="text-body">المبيعات</span><span class="font-bold text-heading">184,200</span></div>
+        <div class="flex justify-between border-b border-line/70 pb-2"><span class="text-body">المشتريات</span><span class="font-bold text-heading">96,400</span></div>
+        <div class="flex justify-between border-b border-line/70 pb-2"><span class="text-body">ضريبة القيمة المضافة</span><span class="font-bold text-heading">13,170</span></div>
+        <div class="flex justify-between border-b border-line/70 pb-2"><span class="text-body">المصروفات</span><span class="font-bold text-heading">21,850</span></div>
+        <div class="flex justify-between pt-1"><span class="font-extrabold text-heading">صافي الربح</span><span class="font-extrabold text-brand">65,950</span></div>
+      </div>
+    </div>
+    <div>
+      <span class="eyebrow">ليه ده بيفرق</span>
+      <h2 class="h-section mt-4">الشغل اللي بيتكرر كل شهر بيتعمل لوحده</h2>
+      <p class="mt-3 text-[14px] leading-[1.95] text-body">
+        كل فاتورة بيع أو مشتريات بتعمل قيدها. وكل سند قبض أو صرف بيتسجل على الحساب الصح.
+        يعني وقت الإقرار، الأرقام موجودة — مش بتتجمّع.
+      </p>
+      <a href="contact.html" class="btn btn-primary btn-sm mt-5">اطلب عرض للباقة الشاملة</a>
+    </div>
+  </div>
+</section>
+
+  </main>
+  <footer class="border-t border-line bg-[#FAF7FF] text-body">
+  <div class="wrap grid gap-10 py-10 md:grid-cols-2 lg:grid-cols-5">
+    <div class="lg:col-span-2">
+      <img src="assets/logo.png" alt="السهم سوفت" class="h-10 w-auto">
+      <p class="mt-4 max-w-sm text-[13.5px] leading-relaxed">
+        برامج محاسبية وإدارية ونقاط بيع تدعم الفاتورة الإلكترونية للمرحلتين الأولى والثانية.
+        في السوق السعودي منذ 2014 — ترخيص يُدفع مرة واحدة، وأجهزة وتركيب ودعم على واتساب.
+      </p>
+      <div class="mt-5 flex flex-wrap gap-2">
+        <a href="https://wa.me/966554635042" target="_blank" rel="noopener" class="chip !text-heading">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="#25D366"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.2 1.2-1.7 1.2-.4 0-1 .1-3.2-.9s-3.5-3.4-3.6-3.6c-.1-.2-.9-1.3-.9-2.4s.6-1.7.8-1.9c.2-.2.4-.3.6-.3h.5c.2 0 .4 0 .6.4l.8 1.9c.1.2 0 .4-.1.6l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.2 1.6 1.9 1.1.9 1.4.9 1.6 1 .2.1.4.1.6-.1l.8-.9c.2-.2.4-.2.6-.1l1.8.9c.2.1.4.2.4.3.1.1.1.6-.1 1.2Z"/></svg>
+          <span dir="ltr" class="inline-block">0554 635 042</span>
+        </a>
+        <a href="tel:+966557745652" class="chip"><span dir="ltr" class="inline-block">0557 745 652</span></a>
+      </div>
+    </div>
+
+    <div>
+      <p class="mb-3 text-[13px] font-extrabold text-heading">المنتجات</p>
+      <ul class="space-y-2 text-[13.5px]">
+        <li><a href="pos.html" class="transition hover:text-brand">نقاط البيع (POS)</a></li>
+        <li><a href="inventory.html" class="transition hover:text-brand">المخزون والمستودعات</a></li>
+        <li><a href="accounting.html" class="transition hover:text-brand">المحاسبة والحسابات</a></li>
+        <li><a href="erp.html" class="transition hover:text-brand">الباقة الشاملة ERP</a></li>
+        <li><a href="e-invoicing.html" class="transition hover:text-brand">الفاتورة الإلكترونية</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <p class="mb-3 text-[13px] font-extrabold text-heading">الشركة</p>
+      <ul class="space-y-2 text-[13.5px]">
+        <li><a href="about.html" class="transition hover:text-brand">عن السهم سوفت</a></li>
+        <li><a href="pricing.html" class="transition hover:text-brand">الأسعار</a></li>
+        <li><a href="compare.html" class="transition hover:text-brand">مقارنة الأنظمة</a></li>
+        <li><a href="sectors.html" class="transition hover:text-brand">القطاعات</a></li>
+        <li><a href="partners.html" class="transition hover:text-brand">برنامج الشركاء</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <p class="mb-3 text-[13px] font-extrabold text-heading">تواصل</p>
+      <ul class="space-y-2 text-[13.5px]">
+        <li><a href="faq.html" class="transition hover:text-brand">الأسئلة الشائعة</a></li>
+        <li><a href="contact.html" class="transition hover:text-brand">اتصل بنا</a></li>
+        <li><a href="mailto:info@alsahmsoft.com" class="transition hover:text-brand">info@alsahmsoft.com</a></li>
+        <li class="leading-relaxed">الطائف — الشهداء الشمالية — شارع 25</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="border-t border-line">
+    <div class="wrap flex flex-col gap-3 py-5 text-[12.5px] text-muted md:flex-row md:items-center md:justify-between">
+      <p>© <span data-year>2026</span> السهم سوفت — جميع الحقوق محفوظة. الوكيل الرئيسي: مؤسسة علم الويب لتقنية المعلومات.</p>
+      <div class="flex items-center gap-4">
+        <a href="privacy.html" class="transition hover:text-brand">سياسة الخصوصية</a>
+        <a href="terms.html" class="transition hover:text-brand">الشروط والأحكام</a>
+        <a href="e-invoicing.html" class="transition hover:text-brand">الفاتورة الإلكترونية في السعودية</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- شريط سفلي ثابت على الموبايل -->
+<div class="fixed inset-x-0 bottom-0 z-40 border-t border-line bg-white/95 px-3 py-2 backdrop-blur md:hidden">
+  <div class="flex gap-2">
+    <a href="https://wa.me/966554635042" target="_blank" rel="noopener" class="btn btn-wa btn-sm flex-1">واتساب</a>
+    <a href="tel:+966554635042" class="btn btn-outline btn-sm flex-1">اتصل بنا</a>
+  </div>
+</div>
+<div class="h-16 md:hidden"></div>
+
+  <!-- ============ مساعد السهم سوفت (شات بدون أي API) ============ -->
+<div class="chatw" id="chatWidget" data-open="false">
+  <button id="chatBtn" class="chatw-btn" type="button" aria-expanded="false" aria-controls="chatPanel" aria-label="مساعد السهم سوفت — افتح المحادثة">
+    <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="10" width="20" height="15" rx="5"/><path d="M16 6.2v3.8"/><circle cx="16" cy="4.7" r="1.5" fill="currentColor" stroke="none"/><circle cx="12.2" cy="17" r="1.5" fill="currentColor" stroke="none"/><circle cx="19.8" cy="17" r="1.5" fill="currentColor" stroke="none"/><path d="M13.2 21.3h5.6"/><path d="M4.6 15v5M27.4 15v5"/></svg>
+  </button>
+
+  <div class="chatw-panel" id="chatPanel" role="dialog" aria-modal="false" aria-labelledby="chatTitle" aria-hidden="true">
+    <div class="chatw-head">
+      <span class="chatw-avatar" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="10" width="20" height="15" rx="5"/><path d="M16 6.2v3.8"/><circle cx="16" cy="4.7" r="1.5" fill="currentColor" stroke="none"/><circle cx="12.2" cy="17" r="1.5" fill="currentColor" stroke="none"/><circle cx="19.8" cy="17" r="1.5" fill="currentColor" stroke="none"/><path d="M13.2 21.3h5.6"/><path d="M4.6 15v5M27.4 15v5"/></svg>
+      </span>
+      <div>
+        <p class="chatw-title" id="chatTitle">مساعد السهم سوفت</p>
+        <p class="chatw-sub">ردود من محتوى الموقع نفسه</p>
+      </div>
+      <button id="chatClose" class="chatw-x" type="button" aria-label="إغلاق المحادثة">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+
+    <div class="chatw-log" id="chatLog" aria-live="polite" role="log" aria-label="محادثة مساعد السهم سوفت"></div>
+
+    <form class="chatw-form" id="chatForm" autocomplete="off">
+      <input id="chatInput" class="chatw-input" type="text" placeholder="اكتب سؤالك…" aria-label="اكتب سؤالك" maxlength="300">
+      <button class="chatw-send" type="submit" aria-label="إرسال">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 4 3.5 10.4a.6.6 0 0 0 0 1.1L9 13.6l2.1 5.5a.6.6 0 0 0 1.1 0L20 4Z"/><path d="m9 13.6 4.6-4.6"/></svg>
+      </button>
+    </form>
+  </div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,15 @@
+{
+  "name": "alsahm-site",
+  "version": "2.0.0",
+  "private": true,
+  "description": "موقع السهم سوفت — فرونت إند فقط، Tailwind CSS",
+  "scripts": {
+    "build": "tailwindcss -i ./src/css/input.css -o ./dist/output.css --minify",
+    "watch": "tailwindcss -i ./src/css/input.css -o ./dist/output.css --watch",
+    "pages": "python3 tools/build.py"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}
